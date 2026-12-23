@@ -1,0 +1,29 @@
+# Виртуальные окружения
+.venv/
+.tdata_venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Секреты — в репо лежит только чистый шаблон SETTINGS.example.env
+SETTINGS.env
+
+# Сессии Telegram = доступ к аккаунтам, только локально
+sessions/
+session_archive/
+*.session
+*.session-journal
+*.manager.lock
+*.lock
+
+# Рабочие каталоги приложения
+avatars/
+logs/
+parsed_data/
+tdata_exports/
+
+# local database
+manager.db*

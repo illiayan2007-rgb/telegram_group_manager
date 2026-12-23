@@ -1,0 +1,13 @@
+TELEGRAM GROUP MANAGER
+
+Запускайте программу только файлом START_WEB.cmd из этой папки.
+Не копируйте сюда main.py, config.py или core.py из Telegram Scenario App.
+Рабочие данные менеджера находятся в manager.db и папке sessions.
+
+Папки session_archive и .tdata_venv также относятся к Group Manager:
+первая хранит архив отключённых сессий, вторая нужна для импорта tdata.
+Папки avatars, logs, parsed_data и tdata_exports этой программе не нужны
+и в чистую сборку не включены.
+
+Если браузер показывает старую страницу, закройте все процессы python.exe,
+снова запустите START_WEB.cmd и обновите страницу сочетанием Ctrl+F5.
